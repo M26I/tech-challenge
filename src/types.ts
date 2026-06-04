@@ -1,0 +1,25 @@
+export type Region = "ENGLAND" | "N.IRELAND" | "SCOTLAND" | "WALES";
+
+export interface Property {
+  id: string;
+  address: string;
+  postcode: string;
+  monthlyRentPence: number;
+  region: Region;
+  capacity: number;
+  tenancyEndDate: string;
+}
+
+export interface Tenant {
+  id: string;
+  propertyId: string;
+  name: string;
+}
+
+export type CurrencyUnit = "pence" | "pounds";
+
+export type PropertyStatus =
+  | "PROPERTY_VACANT"
+  | "PARTIALLY_VACANT"
+  | "PROPERTY_ACTIVE"
+  | "PROPERTY_OVERDUE";
